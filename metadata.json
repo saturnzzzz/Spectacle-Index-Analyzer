@@ -1,0 +1,5 @@
+{
+  "name": "Spectacle Index Analyzer",
+  "description": "AI-powered video analysis tool that calculates the Spectacle Index based on content dimensions.",
+  "requestFramePermissions": []
+}
